@@ -1,0 +1,4 @@
+*.zip
+config.txt
+.venv/
+chromedriver-win64/  
